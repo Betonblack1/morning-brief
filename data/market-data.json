@@ -1,36 +1,36 @@
 {
-  "generated": "2026-12-03T14:19:02.718Z",
-  "date": "2026-12-03",
+  "generated": "2026-12-04T20:12:06.182Z",
+  "date": "2026-12-04",
   "indices": [
     {
       "name": "S&P 500",
-      "val": "738.86",
-      "chg": -0.0257,
-      "price": 738.86
+      "val": "727.37",
+      "chg": -1.5977,
+      "price": 727.37
     },
     {
       "name": "NASDAQ",
-      "val": "666.26",
-      "chg": -0.5597,
-      "price": 666.26
+      "val": "654.26",
+      "chg": -2.6631,
+      "price": 654.26
     },
     {
       "name": "DOW",
-      "val": "512.61",
-      "chg": 0.6776,
-      "price": 512.61
+      "val": "507.50",
+      "chg": -0.8266,
+      "price": 507.5
     },
     {
       "name": "RUSSELL",
-      "val": "276.97",
-      "chg": 0.5263,
-      "price": 276.97
+      "val": "275.67",
+      "chg": -0.3758,
+      "price": 275.67
     },
     {
       "name": "VIX",
-      "val": "19.08",
-      "chg": -2.6531,
-      "price": 19.08
+      "val": "20.41",
+      "chg": 6.6911,
+      "price": 20.41
     },
     {
       "name": "10Y",
@@ -43,149 +43,149 @@
     {
       "name": "Tech",
       "symbol": "XLK",
-      "chg": -0.888
+      "chg": -3.7764
     },
     {
       "name": "Health",
       "symbol": "XLV",
-      "chg": 1.687
+      "chg": 1.3861
     },
     {
       "name": "Financials",
       "symbol": "XLF",
-      "chg": 0.651
+      "chg": -0.4064
     },
     {
       "name": "Energy",
       "symbol": "XLE",
-      "chg": 0.8718
+      "chg": 0.1114
     },
     {
       "name": "Cons Disc",
       "symbol": "XLY",
-      "chg": -0.0412
+      "chg": -0.8115
     },
     {
       "name": "Industrials",
       "symbol": "XLI",
-      "chg": 0.5058
+      "chg": -0.917
     },
     {
       "name": "Materials",
       "symbol": "XLB",
-      "chg": -0.2708
+      "chg": 0.5747
     },
     {
       "name": "Real Estate",
       "symbol": "XLRE",
-      "chg": 0.528
+      "chg": 0.9342
     },
     {
       "name": "Utilities",
       "symbol": "XLU",
-      "chg": 1.3898
+      "chg": -0.5375
     },
     {
       "name": "Cons Staples",
       "symbol": "XLP",
-      "chg": 1.2704
+      "chg": 0.8724
     },
     {
       "name": "Comm Svcs",
       "symbol": "XLC",
-      "chg": -0.2886
+      "chg": -0.5615
     }
   ],
   "keyLevels": [
     {
       "tag": "support",
       "label": "SPY Support",
-      "val": "736.75"
+      "val": "726.47"
     },
     {
       "tag": "resist",
       "label": "SPY Resist",
-      "val": "741.32"
+      "val": "736.20"
     },
     {
       "tag": "pivot",
       "label": "QQQ Pivot",
-      "val": "665.96"
+      "val": "657.07"
     }
   ],
   "fearGreed": {
-    "score": 69,
+    "score": 63,
     "label": "Greed"
   },
   "earnings": [
     {
-      "ticker": "AGX",
-      "info": "EPS Est: 3.1899",
-      "when": "AMC"
+      "ticker": "BBW",
+      "info": "EPS Est: 0.4276",
+      "when": ""
     },
     {
-      "ticker": "BF.B",
-      "info": "EPS Est: 0.4712",
-      "when": "BMO"
-    },
-    {
-      "ticker": "BWTL",
+      "ticker": "BGI",
       "info": "EPS Est: N/A",
       "when": ""
     },
     {
-      "ticker": "CHPT",
-      "info": "EPS Est: -0.5202",
-      "when": "AMC"
+      "ticker": "CFTN",
+      "info": "EPS Est: N/A",
+      "when": ""
     },
     {
-      "ticker": "CSIQ",
-      "info": "EPS Est: -0.8486",
-      "when": "BMO"
+      "ticker": "DVTC",
+      "info": "EPS Est: N/A",
+      "when": ""
     },
     {
-      "ticker": "CURV",
-      "info": "EPS Est: 0.0051",
-      "when": "AMC"
+      "ticker": "DYNC",
+      "info": "EPS Est: N/A",
+      "when": ""
+    },
+    {
+      "ticker": "FOTB",
+      "info": "EPS Est: N/A",
+      "when": ""
     }
   ],
   "econ": [],
   "news": [
     {
-      "time": "8:40 AM",
-      "text": "Apple was one of Warren Buffett's best investments. Here's what made it special",
-      "tag": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/03/warren-buffett-apple-investment.html"
-    },
-    {
-      "time": "7:41 AM",
-      "text": "What will happen to Warren Buffett’s $158 billion fortune?",
-      "tag": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/03/what-will-happen-to-warren-buffetts-158-billion-fortune.html"
-    },
-    {
-      "time": "7:19 AM",
-      "text": "COMMENTARY: Asia's LNG imports set for 2026 drop as Iran conflict bites - Reuters",
+      "time": "2:14 PM",
+      "text": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters",
       "tag": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVGJHY1ZESWZHOWFsVzVsQlVkM2k1UzAxUVJoeUxoNVFxVmpQSnBaOXQ2OHJobGJVTm9OTm9ablI0eTcyU0JrVUE4SUhkV09pQnowbFpvQWpDYkw0U0xLUFZ3QTZIVzYzUks4aG5MSlpNTjVTSS05UUV2dGZoVGFURVF0cF96cmZNcGw1ZUd5ZVJXUzFETXY3YzVKU01GeUlXM1c2cXhrZnI4NUVHTXhKbng4SmhSckVySnU3MA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWXhEVk81TXpSMFVpX09YX29jM0xuRHlHeENad0FRWF94TVNnanozZTlTMTV3bnRyeHRVR1VHUWJ4QUVyUzFCOVhzRnBNeW10QmlzQy1paU5NMmJPWDFiMFY3eUdnYWM2cno2UmRjbXVpT2xxcG4xa2J0VEx5LUQyaFVDS0N6VWNPbnZsaUNqTXp3TGxNNnljNk1la1IzR0R4b2NYY0VSQTBVX05yZDc5QmhQZFdiaUFYdFYzUWFTb2c?oc=5"
     },
     {
-      "time": "7:09 AM",
-      "text": "Syria's navy commander among four senior officers killed in Saudi military exercise, source says - Reuters",
-      "tag": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMUZnLUY4LWVyM0xYMTdXZGkxekpNRUdqUkJfbTVGcE56VWU1UlFEdHpLTExaazE4TFNLd0JkZFNhLVJHYUtJTktLa0pUZy03N2tBTjdKeXdUbzd5QllwVkFCLU5xT3VSZzhkMTFpSk55NWx5RU1WaVhQX3F6RV9IbVNzYjRGMGhhU241a21aLW9hdXRTYXBOTlF2cy1raEJERnduaEhiWG4yWnRUSlJsT1VsNEIxeG9kYlJpdjdfeEdNaVZa?oc=5"
-    },
-    {
-      "time": "7:00 AM",
-      "text": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
+      "time": "1:37 PM",
+      "text": "Government shutdown threat could derail holiday travel",
       "tag": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html"
+      "url": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html"
     },
     {
-      "time": "1:36 AM",
-      "text": "Malaysia's ex-PM Muhyiddin acquitted of sedition charge, lawyer says - Reuters",
+      "time": "1:11 PM",
+      "text": "Anti-government protesters gather across Lebanon in 'day of rage' called by Hezbollah - Reuters",
       "tag": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTjcxV3V0dUVLSVpkcHp0SlMwNXZwTy1jQjJ0bXJPNWlpVVlqLWJWUU52T2xrODAyMmdFaUZHV3hMcXN2a1FWbmRPR05TVjBDOWNHYXRnX21QMHRPby1ra015bzAtQkFCZkR5VHh1T1JfUGxyZmN4cFM4N3M3R0lXa0ZtWWx6N0piMk1lbUFPdVRxTV81ZFR3MC15NENfSkhWX2dIUkUwMUF5dnk2T1ZQdnN3a3NmT2l6YUE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOODc0b014V1hHcERwRG5MX0FnM1ZUbUVOY3A3aUpzbHdWT1E2QjNqVXFhTWZMZGlOQ0xGdEowaUNfRVd5dEwwYUVUalB4bjgzem9YeE5VNlJ2aV9CTXhucTZ3RWVkakxrTjM2Z1l4bkM1cDJoa2ZkeFFSRmRxbFpaaHFFeVdHSXdac1ZTbGFCOUVZT1Z6Z01NTXNTbVR3VVdWYTF4WlJPTVI3Slk3MDVRRW1tSU1yclJJdHgzSFpJVzFNMExwQ3hQdnQ4R3A4TzQ?oc=5"
+    },
+    {
+      "time": "1:09 PM",
+      "text": "Where Jim Cramer stands on Nvidia after another brutal week",
+      "tag": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/04/where-jim-cramer-stands-on-nvidia-after-another-brutal-week.html"
+    },
+    {
+      "time": "1:02 PM",
+      "text": "EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails - Reuters",
+      "tag": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUDktQjZKQmZEdy1PZWdLaFhaeTUxdDJqY0NsTjJrcnFaVE9VNC1hTHI0Z285LTk1LURHNkY5NzM1eFlFb1dGQlpaZzdTNjM5bF9CZ3hVZXBIeHV3N2ZXbHd2X0NiMVpLeXUxaDZpYTRlbDRQbnQ2V2UwNkdDcWRtTmxIUG9DeGdjOEIxSXMwckQ1MzlFUHVZRjNLbWVZVldjeHhnczdET2FsSHdEa0E?oc=5"
+    },
+    {
+      "time": "12:38 PM",
+      "text": "How cryptography guards what matters most: Visualization",
+      "tag": "CNBC",
+      "url": "https://www.cnbc.com/cryptography-explainer/"
     }
   ],
   "brief": "<p>Brief generation failed. Market data is still current.</p>",
@@ -196,57 +196,57 @@
         "stocks": [
           {
             "ticker": "NVDA",
-            "price": 151.72,
-            "changePct": -3.16,
-            "volume": 206435675.881466,
-            "ema21": 165.12,
-            "sma50": 197.93,
-            "pct21": -8.12,
-            "pct50": -23.35,
+            "price": 137.83,
+            "changePct": -8.46,
+            "volume": 265504113.571633,
+            "ema21": 163.78,
+            "sma50": 196.43,
+            "pct21": -15.84,
+            "pct50": -29.83,
             "grade": "extended"
           },
           {
             "ticker": "MSFT",
-            "price": 476.54,
-            "changePct": 0.23,
-            "volume": 22974245.76053,
-            "ema21": 502.39,
-            "sma50": 518.37,
-            "pct21": -5.15,
-            "pct50": -8.07,
-            "grade": "extended"
-          },
-          {
-            "ticker": "META",
-            "price": 646.3,
-            "changePct": -0.26,
-            "volume": 12072260.496896,
-            "ema21": 626.7,
-            "sma50": 667.03,
-            "pct21": 3.13,
-            "pct50": -3.11,
+            "price": 448.88,
+            "changePct": -3.9,
+            "volume": 20402326.981372,
+            "ema21": 499.16,
+            "sma50": 517.7,
+            "pct21": -10.07,
+            "pct50": -13.29,
             "grade": "extended"
           },
           {
             "ticker": "AMD",
-            "price": 457.75,
-            "changePct": -1.28,
-            "volume": 23123857.916212,
-            "ema21": 475.49,
-            "sma50": 536.94,
-            "pct21": -3.73,
-            "pct50": -14.75,
+            "price": 451.01,
+            "changePct": -8.04,
+            "volume": 28221358.589605,
+            "ema21": 476.86,
+            "sma50": 534.46,
+            "pct21": -5.42,
+            "pct50": -15.61,
             "grade": "extended"
           },
           {
             "ticker": "AAPL",
-            "price": 350.95,
-            "changePct": -0.07,
-            "volume": 30797279.193033,
-            "ema21": 350.29,
-            "sma50": 344.3,
-            "pct21": 0.19,
-            "pct50": 1.93,
+            "price": 344.97,
+            "changePct": -0.54,
+            "volume": 33543945.092618,
+            "ema21": 349.99,
+            "sma50": 344.5,
+            "pct21": -1.43,
+            "pct50": 0.14,
+            "grade": "zone"
+          },
+          {
+            "ticker": "META",
+            "price": 625.04,
+            "changePct": -0.39,
+            "volume": 10509152.148318,
+            "ema21": 626.82,
+            "sma50": 664.7,
+            "pct21": -0.28,
+            "pct50": -5.97,
             "grade": "zone"
           }
         ]
@@ -290,24 +290,24 @@
         "stocks": [
           {
             "ticker": "NVDA",
-            "price": 151.72,
-            "changePct": -3.16,
-            "volume": 206435675.881466,
-            "ema21": 165.12,
-            "sma50": 197.93,
-            "pct21": -8.12,
-            "pct50": -23.35,
+            "price": 137.83,
+            "changePct": -8.46,
+            "volume": 265504113.571633,
+            "ema21": 163.78,
+            "sma50": 196.43,
+            "pct21": -15.84,
+            "pct50": -29.83,
             "grade": "extended"
           },
           {
             "ticker": "AMD",
-            "price": 457.75,
-            "changePct": -1.28,
-            "volume": 23123857.916212,
-            "ema21": 475.49,
-            "sma50": 536.94,
-            "pct21": -3.73,
-            "pct50": -14.75,
+            "price": 451.01,
+            "changePct": -8.04,
+            "volume": 28221358.589605,
+            "ema21": 476.86,
+            "sma50": 534.46,
+            "pct21": -5.42,
+            "pct50": -15.61,
             "grade": "extended"
           }
         ]
@@ -318,76 +318,54 @@
       },
       {
         "sector": "Memory",
-        "stocks": []
-      },
-      {
-        "sector": "Space",
-        "stocks": []
-      },
-      {
-        "sector": "Drones",
         "stocks": [
           {
-            "ticker": "JOBY",
-            "price": 3.88,
-            "changePct": -5.13,
-            "volume": 25948489.182686,
-            "ema21": 4.41,
-            "sma50": 5.04,
-            "pct21": -12.04,
-            "pct50": -23.07,
-            "grade": "extended"
+            "ticker": "MU",
+            "price": 731.75,
+            "changePct": -3.86,
+            "volume": 34951617.942824,
+            "ema21": 732.03,
+            "sma50": 862.36,
+            "pct21": -0.04,
+            "pct50": -15.15,
+            "grade": "zone"
           },
           {
-            "ticker": "ACHR",
-            "price": 3.51,
-            "changePct": 0,
-            "volume": 24701850.141796,
-            "ema21": 3.62,
-            "sma50": 4.22,
-            "pct21": -3.1,
-            "pct50": -16.73,
-            "grade": "extended"
-          },
-          {
-            "ticker": "ONDS",
-            "price": 4.36,
-            "changePct": 1.16,
-            "volume": 30048122.733387,
-            "ema21": 4.71,
-            "sma50": 5.9,
-            "pct21": -7.47,
-            "pct50": -26.13,
-            "grade": "extended"
-          },
-          {
-            "ticker": "UMAC",
-            "price": 12.75,
-            "changePct": 16.12,
-            "volume": 5145223.824686,
-            "ema21": 11.62,
-            "sma50": 16.03,
-            "pct21": 9.74,
-            "pct50": -20.47,
-            "grade": "extended"
-          }
-        ]
-      },
-      {
-        "sector": "Defense",
-        "stocks": [
-          {
-            "ticker": "PLTR",
-            "price": 183.84,
-            "changePct": 0,
-            "volume": 18289198.61849,
-            "ema21": 170.2,
-            "sma50": 182.2,
-            "pct21": 8.01,
-            "pct50": 0.9,
+            "ticker": "WDC",
+            "price": 318.77,
+            "changePct": -3.34,
+            "volume": 4861549.727852,
+            "ema21": 311.91,
+            "sma50": 352.02,
+            "pct21": 2.2,
+            "pct50": -9.45,
             "grade": "zone"
           }
         ]
+      },
+      {
+        "sector": "Space",
+        "stocks": [
+          {
+            "ticker": "ASTS",
+            "price": 27.93,
+            "changePct": -8.09,
+            "volume": 11929367.185039,
+            "ema21": 30.82,
+            "sma50": 40.82,
+            "pct21": -9.37,
+            "pct50": -31.58,
+            "grade": "extended"
+          }
+        ]
+      },
+      {
+        "sector": "Drones",
+        "stocks": []
+      },
+      {
+        "sector": "Defense",
+        "stocks": []
       }
     ]
   }

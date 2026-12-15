@@ -1,36 +1,36 @@
 {
-  "generated": "2026-12-12T04:57:03.191Z",
-  "date": "2026-12-12",
+  "generated": "2026-12-15T09:18:50.744Z",
+  "date": "2026-12-15",
   "indices": [
     {
       "name": "S&P 500",
-      "val": "705.29",
-      "chg": 0.2544,
-      "price": 705.29
+      "val": "697.43",
+      "chg": -1.1144,
+      "price": 697.43
     },
     {
       "name": "NASDAQ",
-      "val": "640.57",
-      "chg": 1.2599,
-      "price": 640.57
+      "val": "631.80",
+      "chg": -1.3691,
+      "price": 631.8
     },
     {
       "name": "DOW",
-      "val": "490.21",
-      "chg": -0.2787,
-      "price": 490.21
+      "val": "485.31",
+      "chg": -0.9996,
+      "price": 485.31
     },
     {
       "name": "RUSSELL",
-      "val": "263.25",
-      "chg": -0.3332,
-      "price": 263.25
+      "val": "260.92",
+      "chg": -0.8851,
+      "price": 260.92
     },
     {
       "name": "VIX",
-      "val": "22.31",
-      "chg": -3.0843,
-      "price": 22.31
+      "val": "22.88",
+      "chg": 2.5549,
+      "price": 22.88
     },
     {
       "name": "10Y",
@@ -43,118 +43,149 @@
     {
       "name": "Tech",
       "symbol": "XLK",
-      "chg": 1.2127
+      "chg": -1.8453
     },
     {
       "name": "Health",
       "symbol": "XLV",
-      "chg": -0.1002
+      "chg": -0.5907
     },
     {
       "name": "Financials",
       "symbol": "XLF",
-      "chg": -0.6585
+      "chg": -1.1968
     },
     {
       "name": "Energy",
       "symbol": "XLE",
-      "chg": -4.8066
+      "chg": -0.9181
     },
     {
       "name": "Cons Disc",
       "symbol": "XLY",
-      "chg": 0.7957
+      "chg": 0.1388
     },
     {
       "name": "Industrials",
       "symbol": "XLI",
-      "chg": 0.6586
+      "chg": -0.8439
     },
     {
       "name": "Materials",
       "symbol": "XLB",
-      "chg": 0.2211
+      "chg": -1.5243
     },
     {
       "name": "Real Estate",
       "symbol": "XLRE",
-      "chg": 0.4611
+      "chg": -0.0689
     },
     {
       "name": "Utilities",
       "symbol": "XLU",
-      "chg": -2.4953
+      "chg": 0.8132
     },
     {
       "name": "Cons Staples",
       "symbol": "XLP",
-      "chg": -0.7007
+      "chg": -0.2576
     },
     {
       "name": "Comm Svcs",
       "symbol": "XLC",
-      "chg": 1.3238
+      "chg": -1.9193
     }
   ],
   "keyLevels": [
     {
       "tag": "support",
       "label": "SPY Support",
-      "val": "701.79"
+      "val": "697.33"
     },
     {
       "tag": "resist",
       "label": "SPY Resist",
-      "val": "711.43"
+      "val": "711.64"
     },
     {
       "tag": "pivot",
       "label": "QQQ Pivot",
-      "val": "639.18"
+      "val": "637.90"
     }
   ],
   "fearGreed": {
-    "score": 55,
+    "score": 53,
     "label": "Neutral"
   },
-  "earnings": [],
+  "earnings": [
+    {
+      "ticker": "AMEN",
+      "info": "EPS Est: N/A",
+      "when": ""
+    },
+    {
+      "ticker": "AQUC",
+      "info": "EPS Est: N/A",
+      "when": ""
+    },
+    {
+      "ticker": "ATHR",
+      "info": "EPS Est: -0.0918",
+      "when": ""
+    },
+    {
+      "ticker": "BACK",
+      "info": "EPS Est: N/A",
+      "when": ""
+    },
+    {
+      "ticker": "CSBR",
+      "info": "EPS Est: 0.0204",
+      "when": ""
+    },
+    {
+      "ticker": "GIS",
+      "info": "EPS Est: 0.9441",
+      "when": ""
+    }
+  ],
   "econ": [],
   "news": [
     {
-      "time": "8:16 PM",
-      "text": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil - Reuters",
+      "time": "1:43 AM",
+      "text": "Two Indian seafarers missing after attack on ship off Oman coast - Reuters",
       "tag": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRWhyYjQ0MkllNHlqa24tODlTX242NUFFNDZEeEE5enVlNW5weGt3U3NoMk5HZGV6OGw0VDMzM0lvYmcwRWVVVS13b1dMM0NQLVRmX0dCdTZuOE5KcVVuczU2SWJRMG5kcVhSY1ZZRGFKSTNqdnQ1OEw1R21DbXRnbkpOSVp1NkRTeFhyc0UtTUp1ZVdDYXU4QXFnZXExTkduYTFTeWdmbkM2UHl5ZTdHbXA1cGV1a1h4S3hBQV9GZktxc1k1?oc=5"
     },
     {
-      "time": "5:09 PM",
-      "text": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza - Reuters",
+      "time": "1:15 AM",
+      "text": "Berlin's economic reform drive stalls as pressure from far right rises - Reuters",
       "tag": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPejM5ZXEweEVCZTQtQXhlZ2o0ZmpjeUhSUlZWeGh6aGtjLVJKTldZeWdWZE9yTGE3T0lVOE54UC00WlkwbThzRFhyNENnb29kODFuT1NraXJUZzkyRGtxZGNTbHZlWmdhZ3djN1dmWkxKQ2pod0M0d0tuWUZoYVB1NndPck1nNlctQWpPcGtNU2hMLUZSNDE1NTE1Rmdnb0Mwb29lb0cxU1hwb2xjZWRwTXF0RkY0Y0J3LTVORw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNHlBOGJSVk1PRVZRcW04NUJfdlBKVExNWHIxNXVZZ29vMjd0cGhGVzJTcUptZ0ZNWS1vMlNENTAyV25ZUzFoY2UzU1RQYi1GcjM2eWpoU2twaVo2VEdHRXVKSk85MmZvUjlVOVJCSXJwRHlaUFU1ZU5jQ0lDTmtFaF9PYUlQVFluUjROQ1FCcmw5V3dORDJNMUJYMmd4YnRCMXJMNzBLR3AzUkxBRlZ3?oc=5"
     },
     {
-      "time": "4:43 PM",
-      "text": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
-      "tag": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html"
-    },
-    {
-      "time": "4:35 PM",
-      "text": "Yemen's Houthis threaten attacks on Riyadh financial district, Jeddah port - Reuters",
+      "time": "8:35 PM",
+      "text": "Boom heard in Riyadh as Saudi coalition says it intercepted Houthi ballistic missile - Reuters",
       "tag": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeVlSc1VxNUZod1FSNVZtY2F0SkhSbU1yRWpfLTRTSjBaWS1Sd0R5VHN6ZjFaaEx0SEJZako2ODdVeU1UaWF4OHNmT2h1MEJsV2FHcTZyTE1oYXUyUUNseEVFZV9QbW5odU56LXI2eF9naEg3WUxmcHYzUExLaTlxTEljNkl6YXNMT2dGOG80V2xxMlYzQmRvd1V0UHVzUjNYUTFQTmFPOERVcFpjdFRIeg?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOY2xfVFBuMTFrSGF3MHdOa0ozYU5PejlxdGFXTlotQl9rX0p2N21iM3dMUXU1TmxFZE5BbG5pNnJOX18wWHJUM044ZHQ0RWpJVXkxUTRsWWFpdUs3YXZqWnJBUnJDRS1ZOWhzOFU4aERXdWVlel9BYjhiT0xpMDNyZG9NS2FKUl9md0tlbTJ3Sko0SUdhNHpMZVFjeDBaZXM3R2tHZnVuU1JoeWR6SHZwOUE0Y2NVNnY1NGF1TExtTDgzd250dF9nNXVVaVk?oc=5"
     },
     {
-      "time": "2:50 PM",
-      "text": "Iran announces second shutdown on Saturday to face gas shortages, flu spread - Reuters",
+      "time": "6:36 PM",
+      "text": "Saudi Arabia expected to host G20 summit in 2030, sources say - Reuters",
       "tag": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR3Y2eDhuNzlja2ItRnFuZ2thS0k4cnJXMmZhX3h6YThjVUdQN1QyN3BTaUR0ZkR4el92MldBeHhYRFRTaGpOMWtiZDZuQlJyWDFfemYyR3c4SnhUd2dwdGt4MDVCMGxtMWVnUUdXTU1MYktKMnYxVnhFYk1Jc21WYWpxdU9yYmc2WG1CLXp0OGlnWGdYN2xjcXVTMTNEVEV0dTktNGljTUkwVWFaaGR6MVZlRnUyd29nYUVhTV9LTXA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaFA2aWVYT2czWVk1SVNpYXRfbmNqWGZSdTNLN0JNM1p5UVBlMGgzRkJUaDh5Z1lsTXVTOElvbHBpNDFzQnJxVEVGNDF1WmFXVmI5bXA4bW84TmxUSkpoeDQtcEJBVy1zU3JQclBTMjg0V0p6Yk1ZcnJaN2Y2cFNfSi1mc0FjcEI0aWtUSHZKQWx3NlY5cmVUUEhTb3l5bWZZSmRHTC1IUmcxT3J6?oc=5"
     },
     {
-      "time": "2:23 PM",
-      "text": "Meta soars in a tough week for the market. What's going right there",
-      "tag": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/11/meta-soars-in-a-tough-week-for-the-market-whats-going-right-there.html"
+      "time": "4:33 PM",
+      "text": "Morocco names first ambassador to Israel, Eisenkot hails move - Reuters",
+      "tag": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ2p5UzQzQ21mdk8ydHNzc1VlLTd2eGdJS2JvdTM1dTVaWmNBOHNmaGctYld6eGNCWHQ4SDlSUkRyT0xqMWRhb284V05WakxEOGZsdWdKb3RJMjBvSWk2QTdqWUtnREtUbEZqR2RXQ1RyMXljaHllbm43Yk1zcEVIbi1CdF85bkRTLUdHVlRRV01XSUU?oc=5"
+    },
+    {
+      "time": "4:26 PM",
+      "text": "PODCAST: Israel October 7 inquiry, G20, AI hacks hit US agencies (Updated) - Reuters",
+      "tag": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdDF6WHlWbkRjWU9jWXFBMngwckdjeXNQUUFISGhSLXBrNnJaTHRFLURtS1ZfQWFxc0sxSjNlaVpISkZDSXFVSzEyY3FwUXhldmtacl96Wm96VzhyS0VxNi14MEZxVWViNHl2Z3B6WURiTVFHWUM1YVhzU2h3YUE4N2FDRFctT3ZKcFQwX2RZR3A1clR4OFVhVlNpV1JlTjEwS0RoSA?oc=5"
     }
   ],
   "brief": "<p>Brief generation failed. Market data is still current.</p>",
@@ -164,58 +195,58 @@
         "sector": "Technology",
         "stocks": [
           {
-            "ticker": "META",
-            "price": 687.34,
-            "changePct": 5.85,
-            "volume": 15804938.945278,
-            "ema21": 629.11,
-            "sma50": 659.64,
-            "pct21": 9.26,
-            "pct50": 4.2,
-            "grade": "approaching"
-          },
-          {
             "ticker": "NVDA",
-            "price": 127.53,
-            "changePct": 1.56,
-            "volume": 330566287.432573,
-            "ema21": 158.73,
-            "sma50": 192.83,
-            "pct21": -19.65,
-            "pct50": -33.86,
+            "price": 123.62,
+            "changePct": -3.07,
+            "volume": 274628607.295499,
+            "ema21": 154.02,
+            "sma50": 188.96,
+            "pct21": -19.74,
+            "pct50": -34.58,
             "grade": "extended"
           },
           {
             "ticker": "MSFT",
-            "price": 439.91,
-            "changePct": -0.38,
-            "volume": 22047251.791741,
-            "ema21": 491.37,
-            "sma50": 515.59,
-            "pct21": -10.47,
-            "pct50": -14.68,
-            "grade": "extended"
-          },
-          {
-            "ticker": "AMD",
-            "price": 420.28,
-            "changePct": 3.15,
-            "volume": 22101006.583174,
-            "ema21": 470.56,
-            "sma50": 526.86,
-            "pct21": -10.68,
-            "pct50": -20.23,
+            "price": 428.19,
+            "changePct": -2.66,
+            "volume": 26893542.150379,
+            "ema21": 487.1,
+            "sma50": 513.92,
+            "pct21": -12.09,
+            "pct50": -16.68,
             "grade": "extended"
           },
           {
             "ticker": "AAPL",
-            "price": 338.65,
-            "changePct": -0.81,
-            "volume": 30017582.843723,
-            "ema21": 349.63,
-            "sma50": 344.86,
-            "pct21": -3.14,
-            "pct50": -1.8,
+            "price": 332.67,
+            "changePct": -1.77,
+            "volume": 31715296.400614,
+            "ema21": 350.23,
+            "sma50": 345.64,
+            "pct21": -5.01,
+            "pct50": -3.75,
+            "grade": "extended"
+          },
+          {
+            "ticker": "AMD",
+            "price": 408.5,
+            "changePct": -2.8,
+            "volume": 24309836.011223,
+            "ema21": 463.57,
+            "sma50": 519.68,
+            "pct21": -11.88,
+            "pct50": -21.39,
+            "grade": "extended"
+          },
+          {
+            "ticker": "META",
+            "price": 659.14,
+            "changePct": -4.1,
+            "volume": 12458522.041712,
+            "ema21": 633.79,
+            "sma50": 656.79,
+            "pct21": 4,
+            "pct50": 0.36,
             "grade": "zone"
           }
         ]
@@ -259,24 +290,24 @@
         "stocks": [
           {
             "ticker": "NVDA",
-            "price": 127.53,
-            "changePct": 1.56,
-            "volume": 330566287.432573,
-            "ema21": 158.73,
-            "sma50": 192.83,
-            "pct21": -19.65,
-            "pct50": -33.86,
+            "price": 123.62,
+            "changePct": -3.07,
+            "volume": 274628607.295499,
+            "ema21": 154.02,
+            "sma50": 188.96,
+            "pct21": -19.74,
+            "pct50": -34.58,
             "grade": "extended"
           },
           {
             "ticker": "AMD",
-            "price": 420.28,
-            "changePct": 3.15,
-            "volume": 22101006.583174,
-            "ema21": 470.56,
-            "sma50": 526.86,
-            "pct21": -10.68,
-            "pct50": -20.23,
+            "price": 408.5,
+            "changePct": -2.8,
+            "volume": 24309836.011223,
+            "ema21": 463.57,
+            "sma50": 519.68,
+            "pct21": -11.88,
+            "pct50": -21.39,
             "grade": "extended"
           }
         ]
@@ -291,68 +322,11 @@
       },
       {
         "sector": "Space",
-        "stocks": [
-          {
-            "ticker": "LUNR",
-            "price": 9.41,
-            "changePct": -4.66,
-            "volume": 7078819.474009,
-            "ema21": 10.67,
-            "sma50": 11.54,
-            "pct21": -11.84,
-            "pct50": -18.44,
-            "grade": "extended"
-          }
-        ]
+        "stocks": []
       },
       {
         "sector": "Drones",
-        "stocks": [
-          {
-            "ticker": "JOBY",
-            "price": 3.67,
-            "changePct": 4.56,
-            "volume": 16329047.325867,
-            "ema21": 4.25,
-            "sma50": 4.89,
-            "pct21": -13.65,
-            "pct50": -24.99,
-            "grade": "extended"
-          },
-          {
-            "ticker": "ACHR",
-            "price": 3.18,
-            "changePct": -0.31,
-            "volume": 21130924.707909,
-            "ema21": 3.56,
-            "sma50": 4.08,
-            "pct21": -10.61,
-            "pct50": -22,
-            "grade": "extended"
-          },
-          {
-            "ticker": "ONDS",
-            "price": 4,
-            "changePct": -2.68,
-            "volume": 32262578.793572,
-            "ema21": 4.61,
-            "sma50": 5.71,
-            "pct21": -13.14,
-            "pct50": -29.91,
-            "grade": "extended"
-          },
-          {
-            "ticker": "UMAC",
-            "price": 10.67,
-            "changePct": -3.96,
-            "volume": 2962505.723502,
-            "ema21": 11.7,
-            "sma50": 15.34,
-            "pct21": -8.8,
-            "pct50": -30.44,
-            "grade": "extended"
-          }
-        ]
+        "stocks": []
       },
       {
         "sector": "Defense",

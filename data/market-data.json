@@ -1,36 +1,36 @@
 {
-  "generated": "2026-12-16T20:40:47.166Z",
-  "date": "2026-12-16",
+  "generated": "2026-12-17T17:30:48.854Z",
+  "date": "2026-12-17",
   "indices": [
     {
       "name": "S&P 500",
-      "val": "698.12",
-      "chg": 1.3869,
-      "price": 698.12
+      "val": "715.40",
+      "chg": 2.7652,
+      "price": 715.4
     },
     {
       "name": "NASDAQ",
-      "val": "641.60",
-      "chg": 2.4053,
-      "price": 641.6
+      "val": "663.02",
+      "chg": 3.7687,
+      "price": 663.02
     },
     {
       "name": "DOW",
-      "val": "480.55",
-      "chg": 0.6261,
-      "price": 480.55
+      "val": "488.49",
+      "chg": 1.8897,
+      "price": 488.49
     },
     {
       "name": "RUSSELL",
-      "val": "259.38",
-      "chg": 1.0952,
-      "price": 259.38
+      "val": "264.24",
+      "chg": 2.2047,
+      "price": 264.24
     },
     {
       "name": "VIX",
-      "val": "22.22",
-      "chg": -5.1238,
-      "price": 22.22
+      "val": "20.88",
+      "chg": -7.0761,
+      "price": 20.88
     },
     {
       "name": "10Y",
@@ -43,149 +43,149 @@
     {
       "name": "Tech",
       "symbol": "XLK",
-      "chg": 3.4737
+      "chg": 4.74
     },
     {
       "name": "Health",
       "symbol": "XLV",
-      "chg": 0.4946
+      "chg": 0.6011
     },
     {
       "name": "Financials",
       "symbol": "XLF",
-      "chg": 0.6817
+      "chg": 1.6739
     },
     {
       "name": "Energy",
       "symbol": "XLE",
-      "chg": 0.5267
+      "chg": 2.3955
     },
     {
       "name": "Cons Disc",
       "symbol": "XLY",
-      "chg": 0.0528
+      "chg": 1.5971
     },
     {
       "name": "Industrials",
       "symbol": "XLI",
-      "chg": 0.7852
+      "chg": 1.9111
     },
     {
       "name": "Materials",
       "symbol": "XLB",
-      "chg": 0.2292
+      "chg": 0.8552
     },
     {
       "name": "Real Estate",
       "symbol": "XLRE",
-      "chg": 0.8044
+      "chg": 0.777
     },
     {
       "name": "Utilities",
       "symbol": "XLU",
-      "chg": 0.5013
+      "chg": 1.001
     },
     {
       "name": "Cons Staples",
       "symbol": "XLP",
-      "chg": -0.0455
+      "chg": 0.1254
     },
     {
       "name": "Comm Svcs",
       "symbol": "XLC",
-      "chg": 0.7962
+      "chg": 1.9761
     }
   ],
   "keyLevels": [
     {
       "tag": "support",
       "label": "SPY Support",
-      "val": "687.76"
+      "val": "703.65"
     },
     {
       "tag": "resist",
       "label": "SPY Resist",
-      "val": "698.62"
+      "val": "716.53"
     },
     {
       "tag": "pivot",
       "label": "QQQ Pivot",
-      "val": "637.12"
+      "val": "658.96"
     }
   ],
   "fearGreed": {
-    "score": 56,
-    "label": "Neutral"
+    "score": 61,
+    "label": "Greed"
   },
   "earnings": [
     {
-      "ticker": "ABM",
-      "info": "EPS Est: 1.2575",
+      "ticker": "ACN",
+      "info": "EPS Est: 3.9838",
       "when": "BMO"
     },
     {
-      "ticker": "BLIN",
-      "info": "EPS Est: 0.0102",
+      "ticker": "AVO",
+      "info": "EPS Est: 0.3257",
+      "when": "AMC"
+    },
+    {
+      "ticker": "BDL",
+      "info": "EPS Est: N/A",
       "when": ""
     },
     {
-      "ticker": "FCEL",
-      "info": "EPS Est: -0.3999",
-      "when": "AMC"
+      "ticker": "BRN",
+      "info": "EPS Est: N/A",
+      "when": ""
     },
     {
-      "ticker": "JBL",
-      "info": "EPS Est: 4.0907",
-      "when": "BMO"
+      "ticker": "BYSI",
+      "info": "EPS Est: N/A",
+      "when": ""
     },
     {
-      "ticker": "LEN",
-      "info": "EPS Est: 1.4935",
-      "when": "AMC"
-    },
-    {
-      "ticker": "MLKN",
-      "info": "EPS Est: 0.4641",
-      "when": "AMC"
+      "ticker": "CAG",
+      "info": "EPS Est: 0.3477",
+      "when": ""
     }
   ],
   "econ": [],
   "news": [
     {
-      "time": "3:23 PM",
-      "text": "Why we don't agree with a Salesforce sell call — plus, can the market hang on here",
-      "tag": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/16/why-we-dont-agree-with-a-salesforce-sell-call-plus-can-the-market-hang-on-here.html"
-    },
-    {
-      "time": "2:41 PM",
-      "text": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say - Reuters",
+      "time": "11:34 AM",
+      "text": "Oil prices up more than 3% as Middle East tanker attacks fan supply concerns - Reuters",
       "tag": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5"
     },
     {
-      "time": "2:40 PM",
-      "text": "Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom",
-      "tag": "CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/12/16/jensen-huang-ceo-accountability.html"
-    },
-    {
-      "time": "2:28 PM",
-      "text": "A massive trade just happened in Anthropic. Watch Options Action live",
-      "tag": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html"
-    },
-    {
-      "time": "2:04 PM",
-      "text": "Incoming House Speaker Jeffries backs mandatory AI safety tests - Reuters",
+      "time": "11:32 AM",
+      "text": "Trump vows to repeatedly veto Epstein files bill even though US Constitution says he can't - Reuters",
       "tag": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX3JEa0ZUb01kcm9hNjNLRVV0QnFkR0ZEMFotQjQ0U2tVcUowek5rU3BwaU9aWGZTNHBrUTdVdFFDX3ppY2lRSGNQd0thQjhFd3E5OEczaUN1SjNQbU05dXgtUW56WlI5ZXQ2RUJsSEE0aVdCRUVvOU9CeVZfNy15RXByTlRMV1ZiSVlBdGV5dTA1UmlEaDdyaEItMW4zQWtsZXB1RmQxOHQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYmE2VHdEWHB3b3laZXRMM1BHR25CY0hydmlxODdseWRMd2k2UWc0T2JvNHIxV2p1TllQN2tLNmthLXdYcGxkaHkwa3pEQUFNRi15M2s2d1B6cXgzOEF6Y1ZyY0o2cWE2S0NZaklKTEtvbUtHZ3ZxSkFncFExWHJvRDY3UDV6RGpJT3ZkVjBQYXhNRHphcnlrRTRsRDhMdzQzSDAxQjR2UVZ4UWpYWGE0WFRhd3hocnhSanV3Sg?oc=5"
     },
     {
-      "time": "1:49 PM",
-      "text": "Israeli strike kills two Nepalese peacekeepers at UN facility in Syria, UN says - Reuters",
-      "tag": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTk3SGdvU2NzQjVCTXJzbkJoVTRGbWlQOFJKenV2NUpHWUpDeVNmRFU5Nkd5ZEJGTTlCUjJ2RlJwUlI3QTBvSWlsbDdwTEFfWmpfNWN5WU5RRm1PZVlEMlVDX3RIZnIwN1ZqTEYxUHNQUFV3d0E2emZ2cW1aV1lXN2F0OFEzaDlXMW5LWmJNLW9STHVsOS1ORGpEeHdfN095SWI0MWZOVjBzQVNzOEhSdEViOHR5VElLUng2RmwtRlFHUlFJanpuUw?oc=5"
+      "time": "11:08 AM",
+      "text": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+      "tag": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html"
+    },
+    {
+      "time": "11:04 AM",
+      "text": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
+      "tag": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html"
+    },
+    {
+      "time": "11:04 AM",
+      "text": "We're adding to our position in a consumer stock that's out of favor",
+      "tag": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/17/were-adding-to-our-position-in-a-consumer-stock-thats-out-of-favor-.html"
+    },
+    {
+      "time": "10:40 AM",
+      "text": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
+      "tag": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html"
     }
   ],
   "brief": "<p>Brief generation failed. Market data is still current.</p>",
@@ -195,59 +195,59 @@
         "sector": "Technology",
         "stocks": [
           {
-            "ticker": "META",
-            "price": 679.31,
-            "changePct": 3.28,
-            "volume": 14897143.774573,
-            "ema21": 635.26,
-            "sma50": 655.27,
-            "pct21": 6.93,
-            "pct50": 3.67,
-            "grade": "approaching"
-          },
-          {
             "ticker": "NVDA",
-            "price": 123.71,
-            "changePct": 3.77,
-            "volume": 269217179.663947,
-            "ema21": 151.46,
-            "sma50": 186.9,
-            "pct21": -18.32,
-            "pct50": -33.81,
+            "price": 135.77,
+            "changePct": 10.13,
+            "volume": 273731713.49556,
+            "ema21": 149.31,
+            "sma50": 184.84,
+            "pct21": -9.07,
+            "pct50": -26.55,
             "grade": "extended"
           },
           {
             "ticker": "MSFT",
-            "price": 424.39,
-            "changePct": 0.5,
-            "volume": 25869301.072263,
-            "ema21": 482.97,
-            "sma50": 512.49,
-            "pct21": -12.13,
-            "pct50": -17.19,
+            "price": 439.98,
+            "changePct": 4.19,
+            "volume": 26952546.941865,
+            "ema21": 479.06,
+            "sma50": 511.04,
+            "pct21": -8.16,
+            "pct50": -13.9,
             "grade": "extended"
           },
           {
             "ticker": "AAPL",
-            "price": 325.98,
-            "changePct": -0.52,
-            "volume": 40289250.989953,
-            "ema21": 349.43,
-            "sma50": 345.8,
-            "pct21": -6.71,
-            "pct50": -5.73,
+            "price": 329.32,
+            "changePct": 0.84,
+            "volume": 41328814.677095,
+            "ema21": 348.44,
+            "sma50": 345.97,
+            "pct21": -5.49,
+            "pct50": -4.81,
+            "grade": "extended"
+          },
+          {
+            "ticker": "META",
+            "price": 708.19,
+            "changePct": 4.47,
+            "volume": 22297686.151102,
+            "ema21": 640.07,
+            "sma50": 654.5,
+            "pct21": 10.64,
+            "pct50": 8.2,
             "grade": "extended"
           },
           {
             "ticker": "AMD",
-            "price": 458.52,
-            "changePct": 10.28,
-            "volume": 26802006.198737,
-            "ema21": 458.63,
-            "sma50": 515.6,
-            "pct21": -0.02,
-            "pct50": -11.07,
-            "grade": "zone"
+            "price": 494.71,
+            "changePct": 8.86,
+            "volume": 24161453.864827,
+            "ema21": 455.3,
+            "sma50": 511.69,
+            "pct21": 8.66,
+            "pct50": -3.32,
+            "grade": "extended"
           }
         ]
       },
@@ -290,25 +290,25 @@
         "stocks": [
           {
             "ticker": "NVDA",
-            "price": 123.71,
-            "changePct": 3.77,
-            "volume": 269217179.663947,
-            "ema21": 151.46,
-            "sma50": 186.9,
-            "pct21": -18.32,
-            "pct50": -33.81,
+            "price": 135.77,
+            "changePct": 10.13,
+            "volume": 273731713.49556,
+            "ema21": 149.31,
+            "sma50": 184.84,
+            "pct21": -9.07,
+            "pct50": -26.55,
             "grade": "extended"
           },
           {
             "ticker": "AMD",
-            "price": 458.52,
-            "changePct": 10.28,
-            "volume": 26802006.198737,
-            "ema21": 458.63,
-            "sma50": 515.6,
-            "pct21": -0.02,
-            "pct50": -11.07,
-            "grade": "zone"
+            "price": 494.71,
+            "changePct": 8.86,
+            "volume": 24161453.864827,
+            "ema21": 455.3,
+            "sma50": 511.69,
+            "pct21": 8.66,
+            "pct50": -3.32,
+            "grade": "extended"
           }
         ]
       },

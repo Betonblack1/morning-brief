@@ -1,36 +1,36 @@
 {
-  "generated": "2026-12-25T18:12:05.842Z",
-  "date": "2026-12-25",
+  "generated": "2026-12-28T21:53:40.260Z",
+  "date": "2026-12-28",
   "indices": [
     {
       "name": "S&P 500",
-      "val": "740.27",
-      "chg": 0.7938,
-      "price": 740.27
+      "val": "738.58",
+      "chg": -0.2229,
+      "price": 738.58
     },
     {
       "name": "NASDAQ",
-      "val": "680.88",
-      "chg": 0.5345,
-      "price": 680.88
+      "val": "678.67",
+      "chg": -0.3187,
+      "price": 678.67
     },
     {
       "name": "DOW",
-      "val": "504.57",
-      "chg": 0.8797,
-      "price": 504.57
+      "val": "504.08",
+      "chg": -0.0892,
+      "price": 504.08
     },
     {
       "name": "RUSSELL",
-      "val": "268.11",
-      "chg": 0.5023,
-      "price": 268.11
+      "val": "267.21",
+      "chg": -0.3208,
+      "price": 267.21
     },
     {
       "name": "VIX",
-      "val": "18.34",
-      "chg": -2.2909,
-      "price": 18.34
+      "val": "17.71",
+      "chg": -3.3824,
+      "price": 17.71
     },
     {
       "name": "10Y",
@@ -43,118 +43,149 @@
     {
       "name": "Tech",
       "symbol": "XLK",
-      "chg": 0.4676
+      "chg": -0.1313
     },
     {
       "name": "Health",
       "symbol": "XLV",
-      "chg": 0.9401
+      "chg": -0.0716
     },
     {
       "name": "Financials",
       "symbol": "XLF",
-      "chg": 1.0086
+      "chg": -0.2139
     },
     {
       "name": "Energy",
       "symbol": "XLE",
-      "chg": 0.91
+      "chg": 0.3544
     },
     {
       "name": "Cons Disc",
       "symbol": "XLY",
-      "chg": 0.549
+      "chg": -0.4201
     },
     {
       "name": "Industrials",
       "symbol": "XLI",
-      "chg": 0.6644
+      "chg": 0
     },
     {
       "name": "Materials",
       "symbol": "XLB",
-      "chg": 0.872
+      "chg": 0.2815
     },
     {
       "name": "Real Estate",
       "symbol": "XLRE",
-      "chg": 1.2097
+      "chg": 0.0221
     },
     {
       "name": "Utilities",
       "symbol": "XLU",
-      "chg": 0.8074
+      "chg": -0.1373
     },
     {
       "name": "Cons Staples",
       "symbol": "XLP",
-      "chg": 0.7016
+      "chg": 0.3146
     },
     {
       "name": "Comm Svcs",
       "symbol": "XLC",
-      "chg": 1.2348
+      "chg": -0.8727
     }
   ],
   "keyLevels": [
     {
       "tag": "support",
       "label": "SPY Support",
-      "val": "736.27"
+      "val": "734.78"
     },
     {
       "tag": "resist",
       "label": "SPY Resist",
-      "val": "740.47"
+      "val": "739.12"
     },
     {
       "tag": "pivot",
       "label": "QQQ Pivot",
-      "val": "680.97"
+      "val": "676.75"
     }
   ],
   "fearGreed": {
-    "score": 72,
+    "score": 75,
     "label": "Greed"
   },
-  "earnings": [],
+  "earnings": [
+    {
+      "ticker": "AGSS",
+      "info": "EPS Est: N/A",
+      "when": ""
+    },
+    {
+      "ticker": "AVK",
+      "info": "EPS Est: N/A",
+      "when": ""
+    },
+    {
+      "ticker": "CCD",
+      "info": "EPS Est: N/A",
+      "when": ""
+    },
+    {
+      "ticker": "CHW",
+      "info": "EPS Est: N/A",
+      "when": ""
+    },
+    {
+      "ticker": "CLRI",
+      "info": "EPS Est: N/A",
+      "when": ""
+    },
+    {
+      "ticker": "CLWT",
+      "info": "EPS Est: N/A",
+      "when": ""
+    }
+  ],
   "econ": [],
   "news": [
     {
-      "time": "8:41 AM",
-      "text": "Russian government says new equipment at oil plants will boost fuel supply - Reuters",
+      "time": "4:16 PM",
+      "text": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
       "tag": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjFCcnJKaE1qcHoyOWdIRFczUDJQb09mNjdidTJ5d1lkaUt0YXp5RnlUdDl5eDNWcXdaUTdLWkhDYWdxczFLbmY4YW1DOHgwbjVQQlNiT2RmcE50c2xNdjhuNDJkeTBQSnF6SEFxRDBlSXA3eURBekprQmk4bVhBWk5HODZiM0x5a0hLNVBtSjUtMV9DZ0V2bVhtR1ZqWGVjVkZ6R1NKYVFhMEFTMGR1Y2EzdG5TbkFQVXlHUWVGc2E?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5"
     },
     {
-      "time": "8:15 AM",
-      "text": "Vessel struck at Yemen's Ras Isa port, military sources say - Reuters",
+      "time": "3:40 PM",
+      "text": "Oil prices settle lower, shaking off US strike on Cuba - Reuters",
       "tag": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhIMTRiSnZ1OW9yWFpsVWhCQTBqU3NJRHRMVnc2U0c2RVVVWVdySHViQVhDek53Mi1kRHkzX1QxTGV0cXp1cFB3cG1PcTJCVzdfUjRsQUM3dFNDM0RRbTIzRkd5aEtmR01tMHFMc2NVMlhUQ0ZBb3JNM0VzdnAxcUU3Yl9JMVZDeWxYV2otSFFNMW9QZDIwMjVyX3hYLU5DdDlORWNuSXR3MjNN?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5"
     },
     {
-      "time": "8:10 AM",
-      "text": "Ousted Bangladeshi PM Hasina to return on December 28, party says - Reuters",
+      "time": "2:39 PM",
+      "text": "US prepared for Cuba retaliation that never came - Reuters",
       "tag": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1ZUaHRtT01fZl9XUXdtWmx4QllRTXNaanNlSXZJYUZIRlBjQUF3X1JVcEYzOW5lWGVJaFo1WEQyNVdrV1JMWjNPQUlHSGJNa01VUjFHYnlKU1ctMFpobWFYTzZVR2REVUVLMFdxbkxmUHpRMVJJb0Y0R2RqM0xIWF83djJGWE9uZWtGSVd5WE1MVGVpSWJMR1dtMWJKOG5ia3hDeHJ1di02UlltQ29QWTBNZw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3VYYlNkVmJEaXM5NU1wMzJlNVpMVzZ0anVKMVJ2SWRxS3NsVlpxdVdpRU5xWk5QT3Z4NjVyTjMybDVaS3JKNVBXRDdHSXhtLXpYbW96akpFdk10T2Z5Q1Q1YVlFbGxJLWgtbFltQjNsWW1RWVVIclRrMEZCdTNoNHV1OTVrOEt1MXp0MmdMNHUtaW9wOGI2Sk1Bcw?oc=5"
     },
     {
-      "time": "6:37 AM",
-      "text": "King Charles leads royal family to Christmas church service without flu-hit Camilla - Reuters",
+      "time": "1:59 PM",
+      "text": "Reuters | Breaking International News & Views - Reuters",
       "tag": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE8tZ2hNa2FhcURvbGFUZGY4clA5d1FnWlJWbnIzV2dfOFVDdDRNQ25lY2s2dzFLV2ZYRHBldA?oc=5"
     },
     {
-      "time": "6:06 AM",
-      "text": "China's central bank vows to maintain financial market stability - Reuters",
-      "tag": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPclh6eXhEMjI4eUl0NWZWUktpUVN0akdhNjhiTnA0RVhPYXZlWURZUHlSSkI4NGdvMDhYbngxb1pMSVdqMl9MWFl1NmppdHQycnJzMFp3dkNrZHhoZXFYTE5WbDdrNlVsTkhhUzdsSUdrZkFGUUZZZ1cyUzRILXFRSXdaeWlOMzFmbkJnWVBRa2tGaFpPa1pRVlgzMmtMdmRlUVdOVA?oc=5"
+      "time": "1:35 PM",
+      "text": "The housing market is still struggling, but prices keep rising. Here's why",
+      "tag": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html"
     },
     {
-      "time": "4:27 AM",
-      "text": "Why is Sheikh Hasina's planned return to Bangladesh contentious? - Reuters",
+      "time": "1:35 PM",
+      "text": "US attack on Cuba pressures world stocks, lifts dollar - Reuters",
       "tag": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNam9zTlNfWHExZy1HODQyR2Q4OGJVMThjRHVxeUp5Zk1xTGs4X21wbFdSSWoxVnhabU5ZNVdsTkxvLV9uT2FkMW9zaGRjbmktZ3VzNUV2enNQc1ZXeHRRYzFnR3pfblo2MXEzUFVhTVlMRjF4RnFqekY3cVlMOXJ0dUFHMXlfbWdUdVhaVEVPYmEtdXJBZlE3NzF2ZkJ4Nkh0eXdjQnFMMUpjMDZubnlIYUR0ako?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5"
     }
   ],
   "brief": "<p>Brief generation failed. Market data is still current.</p>",
@@ -165,57 +196,57 @@
         "stocks": [
           {
             "ticker": "META",
-            "price": 736.93,
-            "changePct": 0.92,
-            "volume": 14089252.575138,
-            "ema21": 663.34,
-            "sma50": 649.78,
-            "pct21": 11.09,
-            "pct50": 13.41,
-            "grade": "extended"
-          },
-          {
-            "ticker": "AMD",
-            "price": 481.14,
-            "changePct": -1.33,
-            "volume": 19969054.601693,
-            "ema21": 463.58,
-            "sma50": 491.97,
-            "pct21": 3.79,
-            "pct50": -2.2,
+            "price": 729.11,
+            "changePct": -1.06,
+            "volume": 12000107.407566,
+            "ema21": 669.68,
+            "sma50": 649.56,
+            "pct21": 8.87,
+            "pct50": 12.25,
             "grade": "extended"
           },
           {
             "ticker": "NVDA",
-            "price": 141.86,
-            "changePct": 0.75,
-            "volume": 239768316.850113,
-            "ema21": 142.03,
-            "sma50": 172.38,
-            "pct21": -0.12,
-            "pct50": -17.71,
+            "price": 141.85,
+            "changePct": 0.01,
+            "volume": 206977735.429779,
+            "ema21": 141.39,
+            "sma50": 170.55,
+            "pct21": 0.33,
+            "pct50": -16.83,
             "grade": "zone"
           },
           {
             "ticker": "MSFT",
-            "price": 466.67,
-            "changePct": 1.4,
-            "volume": 28512725.094545,
-            "ema21": 461.81,
-            "sma50": 500.31,
-            "pct21": 1.05,
-            "pct50": -6.72,
+            "price": 463.73,
+            "changePct": -0.62,
+            "volume": 18200090.22549,
+            "ema21": 461.56,
+            "sma50": 498.66,
+            "pct21": 0.47,
+            "pct50": -7,
             "grade": "zone"
           },
           {
             "ticker": "AAPL",
-            "price": 345.71,
-            "changePct": 0.96,
-            "volume": 39085316.643289,
-            "ema21": 341.79,
-            "sma50": 345.6,
-            "pct21": 1.15,
-            "pct50": 0.03,
+            "price": 343.76,
+            "changePct": -0.55,
+            "volume": 32543793.168332,
+            "ema21": 341.76,
+            "sma50": 345.61,
+            "pct21": 0.59,
+            "pct50": -0.54,
+            "grade": "zone"
+          },
+          {
+            "ticker": "AMD",
+            "price": 484.13,
+            "changePct": 0.63,
+            "volume": 24903174.422158,
+            "ema21": 464.67,
+            "sma50": 489.6,
+            "pct21": 4.19,
+            "pct50": -1.12,
             "grade": "zone"
           }
         ]
@@ -258,25 +289,25 @@
         "sector": "Semis",
         "stocks": [
           {
-            "ticker": "AMD",
-            "price": 481.14,
-            "changePct": -1.33,
-            "volume": 19969054.601693,
-            "ema21": 463.58,
-            "sma50": 491.97,
-            "pct21": 3.79,
-            "pct50": -2.2,
-            "grade": "extended"
+            "ticker": "NVDA",
+            "price": 141.85,
+            "changePct": 0.01,
+            "volume": 206977735.429779,
+            "ema21": 141.39,
+            "sma50": 170.55,
+            "pct21": 0.33,
+            "pct50": -16.83,
+            "grade": "zone"
           },
           {
-            "ticker": "NVDA",
-            "price": 141.86,
-            "changePct": 0.75,
-            "volume": 239768316.850113,
-            "ema21": 142.03,
-            "sma50": 172.38,
-            "pct21": -0.12,
-            "pct50": -17.71,
+            "ticker": "AMD",
+            "price": 484.13,
+            "changePct": 0.63,
+            "volume": 24903174.422158,
+            "ema21": 464.67,
+            "sma50": 489.6,
+            "pct21": 4.19,
+            "pct50": -1.12,
             "grade": "zone"
           }
         ]
@@ -287,30 +318,7 @@
       },
       {
         "sector": "Memory",
-        "stocks": [
-          {
-            "ticker": "WDC",
-            "price": 359.81,
-            "changePct": -0.77,
-            "volume": 5529338.178111,
-            "ema21": 327.46,
-            "sma50": 326.46,
-            "pct21": 9.88,
-            "pct50": 10.22,
-            "grade": "extended"
-          },
-          {
-            "ticker": "MU",
-            "price": 760.23,
-            "changePct": -1.4,
-            "volume": 30003309.487164,
-            "ema21": 756.57,
-            "sma50": 787.27,
-            "pct21": 0.48,
-            "pct50": -3.43,
-            "grade": "zone"
-          }
-        ]
+        "stocks": []
       },
       {
         "sector": "Space",

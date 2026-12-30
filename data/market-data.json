@@ -1,36 +1,36 @@
 {
-  "generated": "2026-12-29T19:30:34.993Z",
-  "date": "2026-12-29",
+  "generated": "2026-12-30T18:56:54.020Z",
+  "date": "2026-12-30",
   "indices": [
     {
       "name": "S&P 500",
-      "val": "734.98",
-      "chg": -0.4874,
-      "price": 734.98
+      "val": "728.93",
+      "chg": -0.9969,
+      "price": 728.93
     },
     {
       "name": "NASDAQ",
-      "val": "673.44",
-      "chg": -0.7706,
-      "price": 673.44
+      "val": "668.05",
+      "chg": -0.9886,
+      "price": 668.05
     },
     {
       "name": "DOW",
-      "val": "503.30",
-      "chg": -0.1547,
-      "price": 503.3
+      "val": "499.02",
+      "chg": -0.9488,
+      "price": 499.02
     },
     {
       "name": "RUSSELL",
-      "val": "265.91",
-      "chg": -0.4865,
-      "price": 265.91
+      "val": "262.25",
+      "chg": -1.6243,
+      "price": 262.25
     },
     {
       "name": "VIX",
-      "val": "17.91",
-      "chg": 1.1293,
-      "price": 17.91
+      "val": "18.30",
+      "chg": 2.4063,
+      "price": 18.3
     },
     {
       "name": "10Y",
@@ -43,108 +43,98 @@
     {
       "name": "Tech",
       "symbol": "XLK",
-      "chg": -0.8486
+      "chg": -0.8178
     },
     {
       "name": "Health",
       "symbol": "XLV",
-      "chg": 0.0772
+      "chg": -0.4127
     },
     {
       "name": "Financials",
       "symbol": "XLF",
-      "chg": -0.125
+      "chg": -0.8397
     },
     {
       "name": "Energy",
       "symbol": "XLE",
-      "chg": 1.2039
+      "chg": -0.7606
     },
     {
       "name": "Cons Disc",
       "symbol": "XLY",
-      "chg": -0.2616
+      "chg": -0.8445
     },
     {
       "name": "Industrials",
       "symbol": "XLI",
-      "chg": -0.4951
+      "chg": -0.8987
     },
     {
       "name": "Materials",
       "symbol": "XLB",
-      "chg": -0.0201
+      "chg": -1.3605
     },
     {
       "name": "Real Estate",
       "symbol": "XLRE",
-      "chg": -0.7083
+      "chg": -1.0698
     },
     {
       "name": "Utilities",
       "symbol": "XLU",
-      "chg": -0.2063
+      "chg": -1.2618
     },
     {
       "name": "Cons Staples",
       "symbol": "XLP",
-      "chg": -0.2128
+      "chg": -1.0758
     },
     {
       "name": "Comm Svcs",
       "symbol": "XLC",
-      "chg": -0.9487
+      "chg": -1.448
     }
   ],
   "keyLevels": [
     {
       "tag": "support",
       "label": "SPY Support",
-      "val": "734.55"
+      "val": "728.77"
     },
     {
       "tag": "resist",
       "label": "SPY Resist",
-      "val": "738.67"
+      "val": "736.98"
     },
     {
       "tag": "pivot",
       "label": "QQQ Pivot",
-      "val": "675.36"
+      "val": "671.21"
     }
   ],
   "fearGreed": {
-    "score": 74,
+    "score": 73,
     "label": "Greed"
   },
   "earnings": [
     {
-      "ticker": "AIXI",
+      "ticker": "DVLT",
+      "info": "EPS Est: -0.0306",
+      "when": ""
+    },
+    {
+      "ticker": "NIPG",
       "info": "EPS Est: N/A",
       "when": ""
     },
     {
-      "ticker": "CHNR",
+      "ticker": "SJ",
       "info": "EPS Est: N/A",
       "when": ""
     },
     {
-      "ticker": "NRT",
-      "info": "EPS Est: N/A",
-      "when": ""
-    },
-    {
-      "ticker": "SRL",
-      "info": "EPS Est: N/A",
-      "when": ""
-    },
-    {
-      "ticker": "TAYD",
-      "info": "EPS Est: 0.9384",
-      "when": ""
-    },
-    {
-      "ticker": "VWAV",
+      "ticker": "YMT",
       "info": "EPS Est: N/A",
       "when": ""
     }
@@ -152,40 +142,40 @@
   "econ": [],
   "news": [
     {
-      "time": "11:56 AM",
-      "text": "If you trade on prediction markets, avoid these 4 types of wagers, experts say",
+      "time": "1:14 PM",
+      "text": "In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human",
       "tag": "CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/12/29/prediction-market-contracts-to-avoid.html"
+      "url": "https://www.cnbc.com/make-it/2026/12/30/gen-z-college-career-fairs.html"
     },
     {
-      "time": "11:55 AM",
-      "text": "Amazon shares are doing something unusual",
+      "time": "12:39 PM",
+      "text": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports - Reuters",
+      "tag": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5"
+    },
+    {
+      "time": "12:20 PM",
+      "text": "Google says the Gemini hack was material. It hasn’t said why",
       "tag": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html"
+      "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html"
     },
     {
-      "time": "11:37 AM",
-      "text": "Nissan to recall more than 196,000 US vehicles over rearview camera glitch, NHTSA says - Reuters",
+      "time": "12:03 PM",
+      "text": "Markets in 2026: Bombs, bonds and bots - Reuters",
       "tag": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNm4wUnJiWThVUXlzelNJaUgzUGJBbzZ5NUEzTjB0cHFoR2pHOXNNTmFTYXF3V0wyNEFhcjJqaF8wZzRLZEJSdGRIcld1c05iYUs5MDhvMnZjUWhNYmIxeWdtWGkySlVuNDNTSURyQ3pHQ3lIVE1QdmtpYi10Rk1abU1HdjhtNGI2LVhFVFk0eUNfQk0yWlBZV3M2NjFLdHp6YkhyVFh5VVBoajRQcEstSGZrR1dGR1Y3NHpN?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54Z0pIOVdzYjJmaVJvVWxDUmdvSjRBbDhkR0MzQ0Z0dnJnNlE5MW9NajhHYUNPOTJXaTl0YjhyU3NnbmNjd3JxRmkxTXJGRURVWXRYRUFrdEc2Y2pHa0x6aWFxdkJVem5XUHFkYkhLVV9CcjVNNVBmdEtEWQ?oc=5"
     },
     {
-      "time": "11:33 AM",
-      "text": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
+      "time": "11:19 AM",
+      "text": "American commercial jets fly over Cuba en route to Jamaica, first since military strikes - Reuters",
       "tag": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeDBIR3BzcDJpdlFiMHN0dHdPUlRXU2VhTE5fWjEtQUtlUjBycjNIRnVGdTBIMUxCQU9KLVU5ZmdmaXJnVDh4TmIzU2pWVENLN3l1Nm8wTjM3RHN5U0V1bExKc2E3dUc3TWFackZRQ0JUMzdOX1c3SGNfMlpSUk1pb3JldUpuUkxvZnE0VGdnNzJYX3J0QXdtX0NJOWF1clNoMmtDa1prZmVnMDJaUWF5LWhQTWRPS2I3WmVnV3I2aDVudjVxbVNtdQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQV3RLNGd2cmJVYjVVSTVqemxDWjVNSV94Y1lLY296Q1E0OGxWelZVTFdWN3JFdkwwTkhCb3owOFFVR3Q3UkFFTG9pSU1EZlNNWUdHRHVJbjBYajNfTFJjcnc4RFdHUW02SkdUeUVSRVZPbVhIR1d3VlFHNHBiQlJwVTRYU0pKZHVvUEVCUWU1MmoxcFpKcjdkdHV1T1djNTg5UURMMm5LQURNMzZoVUZ5dTRTaXk0N0ZubnJQVkFNazlKRnAxT3ExeU0xWmlSUmtLZEswTURR?oc=5"
     },
     {
-      "time": "11:24 AM",
-      "text": "German police suspect deliberate blast after deadly building collapse - Reuters",
+      "time": "11:13 AM",
+      "text": "Global, Wall Street shares slip ahead of Federal Reserve minutes - Reuters",
       "tag": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbzNKWlVrSEpqZkFxcTB5QTdpR0hGX2Q3OUMtLTJISmF2dk42VU1NRjhuaVhkT2FDbEkzMWYtNC1hdVZSTWktekp6NWlpY0VDN1c5a1pFdlNWeTRpZjkybkhnZTNPVFlFQlZ4bm9fZ0JLcEdSUDlabkhsS0YyaTFHVjV5TGtFYTMwY05ZTm1vUlJvZG9uV0FGRUhjbW9URm0tZU83VThIZ3h3MmRFWVQ4QjlNSWk?oc=5"
-    },
-    {
-      "time": "11:22 AM",
-      "text": "Reuters | Breaking International News & Views - Reuters",
-      "tag": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE8tZ2hNa2FhcURvbGFUZGY4clA5d1FnWlJWbnIzV2dfOFVDdDRNQ25lY2s2dzFLV2ZYRHBldA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5"
     }
   ],
   "brief": "<p>Brief generation failed. Market data is still current.</p>",
@@ -195,58 +185,58 @@
         "sector": "Technology",
         "stocks": [
           {
-            "ticker": "META",
-            "price": 721.9,
-            "changePct": -0.99,
-            "volume": 8122746.936419,
-            "ema21": 675.25,
-            "sma50": 648.91,
-            "pct21": 6.91,
-            "pct50": 11.25,
-            "grade": "approaching"
-          },
-          {
             "ticker": "NVDA",
-            "price": 139.57,
-            "changePct": -1.61,
-            "volume": 200505583.451143,
-            "ema21": 141.34,
-            "sma50": 168.8,
-            "pct21": -1.25,
-            "pct50": -17.32,
-            "grade": "zone"
+            "price": 136.21,
+            "changePct": -2.78,
+            "volume": 136197241.543516,
+            "ema21": 141.31,
+            "sma50": 164.22,
+            "pct21": -3.61,
+            "pct50": -17.06,
+            "grade": "extended"
           },
           {
             "ticker": "MSFT",
-            "price": 460.71,
-            "changePct": -0.65,
-            "volume": 12496471.347767,
-            "ema21": 461.46,
-            "sma50": 497,
-            "pct21": -0.16,
-            "pct50": -7.3,
+            "price": 460.09,
+            "changePct": -0.38,
+            "volume": 11755451.306885,
+            "ema21": 462.08,
+            "sma50": 492.8,
+            "pct21": -0.43,
+            "pct50": -6.64,
             "grade": "zone"
           },
           {
             "ticker": "AAPL",
-            "price": 343.22,
-            "changePct": -0.16,
-            "volume": 24437843.67203,
-            "ema21": 341.83,
-            "sma50": 345.63,
-            "pct21": 0.41,
-            "pct50": -0.7,
+            "price": 338.57,
+            "changePct": -1.41,
+            "volume": 20697101.245449,
+            "ema21": 342.42,
+            "sma50": 345.72,
+            "pct21": -1.12,
+            "pct50": -2.07,
+            "grade": "zone"
+          },
+          {
+            "ticker": "META",
+            "price": 701.54,
+            "changePct": -2.84,
+            "volume": 7715096.602983,
+            "ema21": 688.64,
+            "sma50": 649,
+            "pct21": 1.87,
+            "pct50": 8.1,
             "grade": "zone"
           },
           {
             "ticker": "AMD",
-            "price": 475.78,
-            "changePct": -1.72,
-            "volume": 15811034.66987,
-            "ema21": 466.73,
-            "sma50": 487.24,
-            "pct21": 1.94,
-            "pct50": -2.35,
+            "price": 472.05,
+            "changePct": -1.03,
+            "volume": 10916400.31041,
+            "ema21": 470.16,
+            "sma50": 482.85,
+            "pct21": 0.4,
+            "pct50": -2.24,
             "grade": "zone"
           }
         ]
@@ -290,24 +280,24 @@
         "stocks": [
           {
             "ticker": "NVDA",
-            "price": 139.57,
-            "changePct": -1.61,
-            "volume": 200505583.451143,
-            "ema21": 141.34,
-            "sma50": 168.8,
-            "pct21": -1.25,
-            "pct50": -17.32,
-            "grade": "zone"
+            "price": 136.21,
+            "changePct": -2.78,
+            "volume": 136197241.543516,
+            "ema21": 141.31,
+            "sma50": 164.22,
+            "pct21": -3.61,
+            "pct50": -17.06,
+            "grade": "extended"
           },
           {
             "ticker": "AMD",
-            "price": 475.78,
-            "changePct": -1.72,
-            "volume": 15811034.66987,
-            "ema21": 466.73,
-            "sma50": 487.24,
-            "pct21": 1.94,
-            "pct50": -2.35,
+            "price": 472.05,
+            "changePct": -1.03,
+            "volume": 10916400.31041,
+            "ema21": 470.16,
+            "sma50": 482.85,
+            "pct21": 0.4,
+            "pct50": -2.24,
             "grade": "zone"
           }
         ]
